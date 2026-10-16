@@ -1,6 +1,6 @@
 <h1><em>La communauté d'Hollow Knight</em></h1>
 
-Hollow knight s'est vendu à plus de<b> 15 millions d'exemplaires </b> et compte une fanbase de <b> plusieurs dizaines de milliers de personnes. </b>
+Hollow knight s'est vendu à plus de<b> 15 millions d'exemplaires </b>, <b>7 millions> pour Silksong, et compte une fanbase de <b> plusieurs dizaines de milliers de personnes. </b>
 
 De nombreuses pages communautaires lui sont dédiées, comme une page reddit, <a href="https://www.reddit.com/r/HollowKnight/?tl=fr>r/HollowKnight</a>, une page <a href="https://hollowknight.fandom.com/fr/wiki/Accueil"> wiki communautaire</a> ( qui est notamment traduite en français ! ), une page communautaire sur <a href="https://steamcommunity.com/app/367520"> Steam</a>...
 
@@ -8,7 +8,7 @@ La communauté échange, demande de l'aide, offre des tutoriels pour les différ
 
 <h3> Mais l'un des évènements les plus marquant de l'histoire des jeux et de la communauté est sûrement l'annonce d'<em>Hollow Knight : Silksong</em></h3>  
 
-Mais comment parler de la communauté d'Hollow Knight sans parler des speedrun ?
+Mais comment parler de la communauté d'Hollow Knight sans parler des <b><em>speedruns</em></b> ?
 
 
 -->
