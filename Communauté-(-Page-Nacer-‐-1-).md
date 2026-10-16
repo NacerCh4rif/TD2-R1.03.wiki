@@ -1,1 +1,0 @@
-Hollow knight s'est vendu à <b> 15 millions d'exemplaires </b> et compte une fanbase de <b> plusieurs dizaines de milliers de personnes </b>
