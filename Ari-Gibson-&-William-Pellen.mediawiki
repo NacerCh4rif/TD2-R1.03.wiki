@@ -3,6 +3,7 @@
 
 === Résumé ===
 Ari Gibson, de son vrai nom Ari Nicholas Gibson, est né le 14 Mai 1983 à Adelaide dans le sud de l'Australie. Ce-dernier est un Artiste, Animateur et Designeur de jeu-vidéos et est notamment connu pour avoir co-fondé le studio de jeu-vidéo Team Cherry.
+
 <img width="20" height="220" alt="image" src="https://github.com/user-attachments/assets/0537fd4f-715b-4edd-a926-9833975c1319" />
 
 === Ses débuts ===
@@ -25,11 +26,20 @@ Il né a Adelaide, une ville située dans le sud de l'Australie, il obtient sa p
 === Résumé ===
 De son vrai nom '''William Adam Victor Pellen''' né en 1985 en Australie, est un designeur de jeu-vidéo. Il est également connu, comme Ari Gibson pour avoir co-fondé et être le co-directeur du studio Team Cherry.
 
+<img width="250" height="334" alt="image" src="https://github.com/user-attachments/assets/c5f9d2cd-07cf-488f-a44f-0f7d15b1b9af" />
+
+
 De 2008 à 2011, il travaille pour Optus, une entreprise de télécommunication, puis se lance comme freelance. Dans son temps libre, il s'amuse à développer des petits jeux comme le jeu-flash <u>''Return to Booty Grotto''</u>.
 
 === Ses début ===
 William Pellen est né dans la ville d'Adelaide au sud de l'Australie en 1985.
-Sa passion pour les jeux-vidéos commence lorsque son père lui introduit le jeu <u>''Zelda II: The Adventure of Link''</u> (1987)
+Sa passion pour les jeux-vidéos commence lorsque son père lui introduit le jeu <u>''Zelda II: The Adventure of Link''</u> (1987). Malgré son très jeune age, il est très vite devenu passionné par les jeux-vidéos, passant "beaucoup de temps à dessiner des niveaux de jeux-vidéos imaginaires" ce qui l'a mener plus tard à entrer lui même dans l'industrie.
 
+=== Sa carrière ===
+==== De 2008 à 2013 ====
+*De 2008 jusqu'à 2011, Pellen travail dans l'entreprise de télécommunication '''Optus''', avant de quitter la société pour se lancer dans le freelance en tant que web designer pour d'autres entreprises comme le <u>'''Lake Albert Caravan Park'''</u>, pour cela, il créé son propre site web intitulé '''Wilco Design'''. En plus de tout cela, il travail en parallèle chez <u>'''Inprint Design Adelaide'''</u> comme web designer également, entre 2013 et 2014.
+*Dans son temps libre, Pellen s'amuse à créer des petits jeux sans s'attendre à ce que le développement de jeux prenne une place bien plus important dans sa vie. Il sort son premier jeu en 2012 intitulé <u>''Return to Booty Grotto''</u>, il s'agit par ailleurs du seul jeu qu'il va produire avant de co-fonder le studio '''Team Cherry'''.
+==== De 2013 à Nos jours ====
+*Vers la fin de l'année 2013, Pellen a été recontacter par son ami de longue date, Ari Gibson, avec qui il était à l'université, qui après avoir vu ses travaux sur ses petits jeux de plateforme, lui à proposer de collaborer. Ensemble, ils développent leur premier jeux en 2013 <u>''Hungry Knight''</u>, sous le nom de '''Team Cherry''', qui fut très mal reçu par le public, puis <u>''Tomb Cat''</u> en fin d'année 2013. Par la suite, en 2014, un Game Jam est organisé avec le thème "Sous la surface" c'est ainsi qu'est né le projet Hollow Knight. Ils se sont énormément investi sur le projet et une fois le Gam Jam terminé, ils décident de développer le jeu complet qui sortira en Février 2017 et qui finira acclamé par la critique.
 Source : Wikipédia, Ari Gibson, TheSilksongPikmin, 15 Octobre 2026, 19:49
 
