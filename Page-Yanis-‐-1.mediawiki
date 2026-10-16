@@ -1,6 +1,6 @@
 == Histoire complète d'Hollow Knight ==
 
-:''En des temps bien antérieurs à la période de début du jeu, un insecte nommé « le Roi Pâle »''
+:''En des temps bien antérieurs à la période de début du jeu, un insecte nommé <br>« le Roi Pâle »''
 ::''initialement un Wyrm, une créature fictive ressemblant à un énorme ver, mais incarné dans un nouveau''  ::::''corps, parvient à convaincre les autres habitants d'Hallownest de le désigner pour roi, et de''
 :::::''délaisser l'entité connue sous le nom de Radiance qu'ils idolâtraient jusque-là.''
 
