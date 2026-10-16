@@ -1,3 +1,4 @@
+----
 == Ari Gibson ==
 
 === Résumé ===
@@ -17,17 +18,18 @@ Il né a Adelaide, une ville située dans le sud de l'Australie, il obtient sa p
 ==== De 2014 à Aujourd'hui ====
 *En 2014 est lancé un Game Jam dont le thème était "Sous la surface". Les deux associés ce lancent donc dans la réalisation d'un tout nouveau jeu qui reprend certaines fonctionnalités de <u>''Hungry Knight''</u> le projet se développe bien, toutefois, ils ratent la deadline et ne peuvent pas proposer leur projet pour le game jam. Malgrès cela, ils se sont énormément investit dans ce projet et décide de développer le jeu complet qu'ils vont nommé <u>''Hollow Knight''</u>. Par la même occasion, ils décident d'officiellement et légalement fonder le studio Team Cherry.
 *Après 3 ans de développement, le jeu sort enfin en Février 2017, et dès sa sortie, le jeu est un franc succès, salué par la critique
-
 ----
 
 == William Pellen ==
+
 === Résumé ===
-De son vrai nom William Adam Victor Pellen né en 1985 en Australie, est un designeur de jeu-vidéo. Il est également connu, comme Ari Gibson pour avoir co-fondé et être le co-directeur du studio Team Cherry.
+De son vrai nom '''William Adam Victor Pellen''' né en 1985 en Australie, est un designeur de jeu-vidéo. Il est également connu, comme Ari Gibson pour avoir co-fondé et être le co-directeur du studio Team Cherry.
 
 De 2008 à 2011, il travaille pour Optus, une entreprise de télécommunication, puis se lance comme freelance. Dans son temps libre, il s'amuse à développer des petits jeux comme le jeu-flash <u>''Return to Booty Grotto''</u>.
 
-=== Ses début
-
+=== Ses début ===
+William Pellen est né dans la ville d'Adelaide au sud de l'Australie en 1985.
+Sa passion pour les jeux-vidéos commence lorsque son père lui introduit le jeu <u>''Zelda II: The Adventure of Link''</u> (1987)
 
 Source : Wikipédia, Ari Gibson, TheSilksongPikmin, 15 Octobre 2026, 19:49
 
