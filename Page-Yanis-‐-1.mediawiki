@@ -31,8 +31,10 @@ ne fût pas aussi vide que l'avait espéré le Roi Pâle,
 et que sa maigre conscience l'empêche de contenir l'énergie du Fléau,
 qui filtre à travers le temple et contamine Hallownest. </pre>
 
-<s>La seule issue possible est d'entrer dans le temple et de se confronter au réceptacle du Fléau.</s>
-Lorsque le joueur brise le premier sceau, le Temple de l'Œuf Noir est d'ailleurs fragilisé, et la zone des Routes oubliées est aussitôt contaminée par le Fléau, lui-même symbolisé par une émanation orange.
+<ins>La seule issue possible est d'entrer dans le temple et de se confronter au réceptacle du Fléau.</ins>
+===Lorsque le joueur brise le premier sceau===, le Temple de l'Œuf Noir est d'ailleurs fragilisé, 
+et la zone des Routes oubliées est aussitôt contaminée par le Fléau,
+==lui-même symbolisé par une émanation orange==.
 Les monstres de la zone sont infectés et beaucoup plus puissants.
 
 Wikipédia  11 octobre 2026 à 19:30 LOBOKO2 
