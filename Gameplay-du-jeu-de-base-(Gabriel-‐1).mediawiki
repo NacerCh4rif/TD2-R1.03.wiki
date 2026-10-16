@@ -58,42 +58,64 @@ Le jeu de base compte <s>36</s>(non je ne sais pas compter) 35 boss :
 *Défenseur Blanc (White Defender)
 *Zote Prince Gris (Grey Prince Zote)
 
- ==<u>Charmes</u>==
+==<u>Charmes</u>==
 
 Comme dit plus haut dans cette page il en existe 37 : 
 
-• Boussole Capricieuse (Wayward Compass) : Affiche votre position en temps réel sur la carte.
-• Essaim Luminescent (Gathering Swarm) : Ramasse automatiquement les Geo qui tombent au sol.
-• Coquille Solide (Stalwart Shell) : Augmente le temps d'invincibilité après avoir reçu un coup.
-• Âme de Sang-sue (Soul Catcher) : Permet de gagner un peu plus d'Âme à chaque coup d'aiguillon.
-• Dévoreur d'Âme (Soul Eater) : Permet de gagner énormément d'Âme à chaque coup d'aiguillon.
-• Maître de la Fuite (Dashmaster) : Permet de foncer (dash) plus souvent et vers le bas.
-• Fureur des Disparus (Fury of the Fallen) : Augmente massivement vos dégâts lorsqu'il ne vous reste qu'un seul masque de vie.
-• Pierre de Dureté (Steady Body) : Supprime le recul vers l'arrière lorsque vous frappez un ennemi.
-• Taillade Rapide (Quick Slash) : Permet de frapper beaucoup plus rapidement avec l'aiguillon.
-• Longue Lame (Longnail) : Augmente légèrement la portée de l'aiguillon.
-• Marque de Fierté (Mark of Pride) : Augmente grandement la portée de l'aiguillon.
-• Gros Dard (Heavy Blow) : Repousse les ennemis plus loin lorsqu'ils reçoivent un coup.
-• Ombre Shamanique (Shaman Stone) : Augmente la taille et les dégâts de tous vos sorts magiques.
-• Tord-Âme (Spell Twister) : Réduit le coût en Âme nécessaire pour lancer un sort.
-• Chant des Larves (Grubsong) : Vous donne de l'Âme à chaque fois que vous subissez des dégâts.
-• Elégie de la Larvemouche (Gruberfly's Elegy) : Tire des faisceaux d'énergie avec l'aiguillon quand votre vie est au maximum.
-• Concentration Rapide (Quick Focus) : Permet de se soigner beaucoup plus vite.
-• Concentration Profonde (Deep Focus) : Soigne deux masques à la fois, mais le soin prend plus de temps.
-• Carapace de Balder (Balder Shell) : Crée une carapace protectrice qui bloque les dégâts pendant que vous vous soignez.
-• Sang de Ruche (Hiveblood) : Régénère automatiquement le dernier masque de vie perdu au bout de quelques secondes.
-• Bénédiction de Joni (Joni's Blessing) : Convertit tous vos masques en masques bleus temporaires et en ajoute plusieurs.
-• Cœur de Sang-de-vie (Lifeblood Heart) : Ajoute 2 masques bleus temporaires lors des repos sur les bancs.
-• Noyau de Sang-de-vie (Lifeblood Core) : Ajoute 4 masques bleus temporaires lors des repos sur les bancs.
-• Porteur de Rêves (Dream Wielder) : Permet de charger l'Aiguillon des Rêves plus vite et d'obtenir deux fois plus d'Âme.
-• Épines d'Agonie (Thorns of Agony) : Fait jaillir des ronces épineuses tout autour de vous quand vous prenez un coup.
-• Champignon à Spores (Spore Shroom) : Libère un nuage de poison infligeant des dégâts pendant que vous vous soignez.
-• Blason du Défenseur (Dung Defender's Crest)  Émet une odeur nauséabonde (nuage toxique permanent) autour de vous.
-• Ombre Tranchante (Sharp Shadow) : Transforme votre dash d'ombre en attaque offensive qui blesse les ennemis.
-• Corps de Fluke (Flukenest) : Remplace le sort d'Esprit Vengeur par une horde de petites sangsues explosives.
-• Chant de la Larve (Glowing Womb) : Consomme votre Âme pour faire apparaître de petites mouches explosives alliées.
-• Cœur Fragile (Fragile Heart) : Ajoute 2 masques de vie supplémentaires. Se brise si vous mourez.
-• Cupidité Fragile (Fragile Greed) : Les ennemis lâchent plus de Geo à leur mort. Se brise si vous mourez.
-• Force Fragile (Fragile Strength) : Augmente les dégâts physiques de l'aiguillon de 50%. Se brise si vous mourez.
-• Âme du Roi (Kingsoul) : Génère continuellement et passivement de l'Âme.
-• Cœur de Vide (Void Heart) : Remplace définitivement l'Âme du Roi. Ne coûte aucun cran et permet de débloquer les vraies fins du jeu.
+*Boussole Capricieuse (Wayward Compass) : Affiche votre position en temps réel sur la carte.
+*Essaim Luminescent (Gathering Swarm) : Ramasse automatiquement les Geo qui tombent au sol.
+*Coquille Solide (Stalwart Shell) : Augmente le temps d'invincibilité après avoir reçu un coup.
+*Âme de Sang-sue (Soul Catcher) : Permet de gagner un peu plus d'Âme à chaque coup d'aiguillon.
+*Dévoreur d'Âme (Soul Eater) : Permet de gagner énormément d'Âme à chaque coup d'aiguillon.
+*Maître de la Fuite (Dashmaster) : Permet de foncer (dash) plus souvent et vers le bas.
+*Fureur des Disparus (Fury of the Fallen) : Augmente massivement vos dégâts lorsqu'il ne vous reste qu'un seul masque de vie.
+*Pierre de Dureté (Steady Body) : Supprime le recul vers l'arrière lorsque vous frappez un ennemi.
+*Taillade Rapide (Quick Slash) : Permet de frapper beaucoup plus rapidement avec l'aiguillon.
+*Longue Lame (Longnail) : Augmente légèrement la portée de l'aiguillon.
+*Marque de Fierté (Mark of Pride) : Augmente grandement la portée de l'aiguillon.
+*Gros Dard (Heavy Blow) : Repousse les ennemis plus loin lorsqu'ils reçoivent un coup.
+*Ombre Shamanique (Shaman Stone) : Augmente la taille et les dégâts de tous vos sorts magiques.
+*Tord-Âme (Spell Twister) : Réduit le coût en Âme nécessaire pour lancer un sort.
+*Chant des Larves (Grubsong) : Vous donne de l'Âme à chaque fois que vous subissez des dégâts.
+*Élégie de la Larvemouche (Gruberfly's Elegy) : Tire des faisceaux d'énergie avec l'aiguillon quand votre vie est au maximum.
+*Concentration Rapide (Quick Focus) : Permet de se soigner beaucoup plus vite.
+*Concentration Profonde (Deep Focus) : Soigne deux masques à la fois, mais le soin prend plus de temps.
+*Carapace de Balder (Balder Shell) : Crée une carapace protectrice qui bloque les dégâts pendant que vous vous soignez.
+*Sang de Ruche (Hiveblood) : Régénère automatiquement le dernier masque de vie perdu au bout de quelques secondes.
+*Bénédiction de Joni (Joni's Blessing) : Convertit tous vos masques en masques bleus temporaires et en ajoute plusieurs.
+*Cœur de Sang-de-vie (Lifeblood Heart) : Ajoute 2 masques bleus temporaires lors des repos sur les bancs.
+*Noyau de Sang-de-vie (Lifeblood Core) : Ajoute 4 masques bleus temporaires lors des repos sur les bancs.
+*Porteur de Rêves (Dream Wielder) : Permet de charger l'Aiguillon des Rêves plus vite et d'obtenir deux fois plus d'Âme.
+*Épines d'Agonie (Thorns of Agony) : Fait jaillir des ronces épineuses tout autour de vous quand vous prenez un coup.
+*Champignon à Spores (Spore Shroom) : Libère un nuage de poison infligeant des dégâts pendant que vous vous soignez.
+*Blason du Défenseur (Dung Defender's Crest)  Émet une odeur nauséabonde (nuage toxique permanent) autour de vous.
+*Ombre Tranchante (Sharp Shadow) : Transforme votre dash d'ombre en attaque offensive qui blesse les ennemis.
+*Corps de Fluke (Flukenest) : Remplace le sort d'Esprit Vengeur par une horde de petites sangsues explosives.
+*Chant de la Larve (Glowing Womb) : Consomme votre Âme pour faire apparaître de petites mouches explosives alliées.
+*Cœur Fragile (Fragile Heart) : Ajoute 2 masques de vie supplémentaires. Se brise si vous mourez.
+*Cupidité Fragile (Fragile Greed) : Les ennemis lâchent plus de Geo à leur mort. Se brise si vous mourez.
+*Force Fragile (Fragile Strength) : Augmente les dégâts physiques de l'aiguillon de 50%. Se brise si vous mourez.
+*Âme du Roi (Kingsoul) : Génère continuellement et passivement de l'Âme.
+*Cœur de Vide (Void Heart) : Remplace définitivement l'Âme du Roi. Ne coûte aucun cran et permet de débloquer les vraies fins du jeu.
+
+==<u>Capacités</u>==
+
+Voici la liste de toutes les capacités du jeu : 
+
+*Esprit Coquille (Focus) : Consomme de l'Âme pour restaurer vos masques de vie. (Obtenu dès le début).
+*Cape de Papillon de Nuit (Mothwing Cloak) : Permet d'effectuer une ruée (dash) horizontale au sol ou dans les airs.
+*Pince de Mante (Mantis Claw) : Permet de rebondir sur les murs et de glisser le long des parois verticales.
+*Cœur de Cristal (Crystal Heart) : Permet de charger un super-dash pour voler en ligne droite sur de très longues distances.
+*Ailes de Monarque (Monarch Wings) : Permet d'effectuer un double saut dans les airs.
+*Cape d'Ombre (Shade Cloak) : Amélioration de la cape qui permet de passer à travers les ennemis et leurs attaques sans subir de dégâts.
+*Larme d'Isma (Isma's Tear) : Vous immunise contre l'acide, vous permettant de nager dans l'eau verte toxique.
+*Aiguillon des Rêves (Dream Nail) : Permet de frapper les ennemis pour récolter de l'Âme et d'accéder au monde des rêves.
+*Esprit Vengeur (Vengeful Spirit) : Tire un projectile d'énergie magique droit devant vous.
+*Âme d'Ombre (Shade Soul) : Version améliorée du sort précédent. Le projectile est plus grand, plus puissant et traverse les murs.
+*Plongeon Désolé (Desolate Dive) : Vous propulse violemment vers le sol, brisant les sols fragiles et créant une onde de choc.
+*Obscurcissement (Descending Dark) : Version améliorée du plongeon. Inflige de lourds dégâts et vous donne une courte période d'invincibilité
+*Spectres Hurlants (Howling Wraiths) : Libère une explosion d'énergie vers le haut pour frapper les ennemis aériens.
+*Cris de l'Abîme (Abyss Shrieks) : Version améliorée des spectres. Déchaîne une tempête d'âmes du Vide dévastatrice vers le haut.
+*Entaille Cyclone (Cyclone Slash) : Enseigné par Oro. Une attaque tourbillonnante qui frappe plusieurs fois les ennemis autour de vous.
+*Entaille Flash (Dash Slash) : Enseigné par Mato. Une attaque puissante vers l'avant déclenchée immédiatement après une ruée.
+*Grande Entaille (Great Slash) : Enseigné par Sheo. Une attaque chargée dévastatrice avec une immense portée devant vous.
