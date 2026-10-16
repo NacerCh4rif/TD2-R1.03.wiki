@@ -25,5 +25,7 @@
 <code>Après une brève cinématique d'introduction, Hollow Knight introduit le joueur in medias res dans une grotte du lugubre monde d'Hallownest, qui semble de prime abord austère et désertique.
 En recherche d'aventure, le Chevalier incarné par le joueur fait halte au village de Dirtmouth, dont il fait la base de ses futures pérégrinations. Sous terre, il découvre de glorieux vestiges, des habitants charismatiques et des créatures dangereuses qui ont fait des souterrains leur habitat. Il croise notamment une insecte nommée Hornet, qui a la protection des vestiges du royaume à cœur.</code>
 
+<q>Elle lui fait comprendre la nécessité de mettre fin à l'infection qui ronge de nouveau les esprits des habitants d'Hallownest.</q>
+
 Wikipédia  11 octobre 2026 à 19:30 LOBOKO2 
 https://www.mediawiki.org/wiki/Help:Formatting/fr
