@@ -26,7 +26,10 @@ En recherche d'aventure, le Chevalier incarné par le joueur fait halte au villa
 
 <q>Elle lui fait comprendre la nécessité de mettre fin à l'infection qui ronge de nouveau les esprits des habitants d'Hallownest.</q>
 
-<pre style ="color: purple">Une interprétation veut en effet que le Hollow Knight ne fût pas aussi vide que l'avait espéré le Roi Pâle, et que sa maigre conscience l'empêche de contenir l'énergie du Fléau, qui filtre à travers le temple et contamine Hallownest. </>
+<pre style ="color: purple">Une interprétation veut en effet que le Hollow Knight
+ne fût pas aussi vide que l'avait espéré le Roi Pâle,
+et que sa maigre conscience l'empêche de contenir l'énergie du Fléau,
+qui filtre à travers le temple et contamine Hallownest. </pre>
 
 Wikipédia  11 octobre 2026 à 19:30 LOBOKO2 
 https://www.mediawiki.org/wiki/Help:Formatting/fr
