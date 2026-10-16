@@ -16,7 +16,10 @@
 ## lors des expérimentations du souverain des insectes, 
 # et le Chevalier incarné par le joueur est l'un d'entre eux.
 
- Le Hollow Knight est destiné à contenir l'infection qui menace le royaume et à être enfermé dans le Temple de l'Œuf Noir, scellé par des chaînes et des sceaux eux-mêmes gardés par les rêves des trois insectes les plus puissants de l'époque : Monomon l'Érudite, Lurien le Veilleur, et Herrah la Bête.
+ Le Hollow Knight est destiné à contenir l'infection qui menace le royaume. 
+ Et à être enfermé dans le Temple de l'Œuf Noir.
+ Scellé par des chaînes et des sceaux eux-mêmes gardés par les rêves des trois insectes.
+ les plus puissants de l'époque : Monomon l'Érudite, Lurien le Veilleur, et Herrah la Bête.
 
 Wikipédia  11 octobre 2026 à 19:30 LOBOKO2 
 https://www.mediawiki.org/wiki/Help:Formatting/fr
