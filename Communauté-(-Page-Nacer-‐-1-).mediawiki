@@ -1,7 +1,11 @@
-<h1>La communauté d'Hollow Knight</h1>
+<h1><em>La communauté d'Hollow Knight</em></h1>
 
-Hollow knight s'est vendu à <b> 15 millions d'exemplaires </b> et compte une fanbase de <b> plusieurs dizaines de milliers de personnes. </b>
+Hollow knight s'est vendu à plus de<b> 15 millions d'exemplaires </b> et compte une fanbase de <b> plusieurs dizaines de milliers de personnes. </b>
 
 De nombreuses pages communautaires lui sont dédiées, comme une page reddit, <a href="https://www.reddit.com/r/HollowKnight/?tl=fr>r/HollowKnight</a>, une page <a href="https://hollowknight.fandom.com/fr/wiki/Accueil"> wiki communautaire</a> ( qui est notamment traduite en français ! ), une page communautaire sur <a href="https://steamcommunity.com/app/367520"> Steam</a>...
 
-La communauté échange, offre des tutoriels pour les différents objectifs à battre dans le jeu (boss ayant fait casser des manettes à plus d'un joueur.euse, Path of Pain...), des tier-list
+La communauté échange, demande de l'aide, offre des tutoriels pour les différents objectifs à battre dans le jeu (boss ayant fait casser des manettes à plus d'un.e joueur.euse, Path of Pain...), des tier-list, des fan arts...
+
+Mais comment parler de la communauté d'Hollow Knight sans parler des speedrun ?
+
+-->
