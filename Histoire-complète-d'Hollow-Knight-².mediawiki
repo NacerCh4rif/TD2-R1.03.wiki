@@ -5,11 +5,14 @@ Les deux [[Histoire complète d'Hollow Knight|fins]] restantes sont accessibles 
 <ol start="59874">
 <li>La toute dernière fin, dont l'issue n'est pas sans espoir,</li>
 <li>nécessite de finir la zone onirique du Palais blanc. </li>
-<ol>
-<li>Hornet surgit de nouveau dans la bataille finale pour immobiliser le Hollow Knight </li>
-<li>et laisser au Chevalier l'opportunité d'utiliser son aiguillon des rêves </li>
-<li>et d'entrer dans la conscience du prisonnier. </li>
-</ol>
+{|
+|-
+| align=left | 54444565.|| Hornet surgit de nouveau dans la bataille finale pour immobiliser le Hollow Knight
+|-
+|align=left | 544456456465.|| et laisser au Chevalier l'opportunité d'utiliser son aiguillon des rêves 
+|-
+|align=right | 5444564465.|| et d'entrer dans la conscience du prisonnier. 
+|}
 <li>Il y découvre une entité nommée Radiance, le véritable ennemi et boss final du jeu, </li>
 <li>à l'origine du Fléau. La possibilité laissée au chevalier est alors de « transcender » le mal.</li> 
 <li>Lorsque Radiance vient à périr sous les coups du Chevalier et</li>
