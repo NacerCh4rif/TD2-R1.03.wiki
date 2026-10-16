@@ -32,10 +32,17 @@ et que sa maigre conscience l'empêche de contenir l'énergie du Fléau,
 qui filtre à travers le temple et contamine Hallownest. </pre>
 
 <ins>La seule issue possible est d'entrer dans le temple et de se confronter au réceptacle du Fléau.</ins>
-===Lorsque le joueur brise le premier sceau===, le Temple de l'Œuf Noir est d'ailleurs fragilisé, 
+
+<nowiki>===Lorsque le joueur brise le premier sceau,===</nowiki>
+
+le Temple de l'Œuf Noir est d'ailleurs fragilisé, 
 et la zone des Routes oubliées est aussitôt contaminée par le Fléau,
-==lui-même symbolisé par une émanation orange==.
+
+<nowiki>==lui-même symbolisé par une émanation orange.==</nowiki>
+
 Les monstres de la zone sont infectés et beaucoup plus puissants.
+
+'''La première fin que débloque naturellement le joueur est funeste. Une fois entré dans le temple, le Chevalier parvient à occire le Hollow Knight, non sans l'aide du concerné : celui-ci se mutile volontairement, comme s'il voulait mourir et laisser le petit Chevalier prendre sa place et mettre fin à ses tourments. Lors du combat, la musique répète le même motif de manière obsessionnelle, un marqueur de la souffrance du Hollow Knight, qui cherche à échapper à sa condition et s'inflige lui-même des dégâts[9]. Le Chevalier finit par absorber le fléau qui le parasite, et se fait enchaîner à la place de son adversaire, devenant Hollow Knight à son tour, un chevalier creux enfermé et condamné à voir l'histoire se répéter.''' '''''Le futur est sombre : plus aucun Rêveur n'aide à sceller le temple, et rien ne laisse indiquer que le Chevalier sera capable de tenir l'énergie du fléau comme le faisait l'ancien Hollow Knight, d'autant que le Roi pâle lui-même considérait le Chevalier incarné par le joueur comme un échec lors de la création du premier Hollow Knight. Peut-être, une fois fini de consumer le Chevalier, le Fléau pourra-t-il simplement gagner Hallownest et poursuivre son œuvre. Il s'agit de la fin accessible par défaut après avoir triomphé des trois Rêveurs.'''''
 
 Wikipédia  11 octobre 2026 à 19:30 LOBOKO2 
 https://www.mediawiki.org/wiki/Help:Formatting/fr
