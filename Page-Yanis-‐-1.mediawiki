@@ -11,5 +11,10 @@
 ;Pour combattre cette infection grandissante,
 :le Roi pâle conçoit un réceptacle, surnommé le « Chevalier creux », en utilisant le vide des abysses. 
 
+# Ce Hollow Knight n'est cependant pas le premier modèle : 
+#* maints rejets ont été créés entre-temps 
+#* lors des expérimentations du souverain des insectes, 
+# et le Chevalier incarné par le joueur est l'un d'entre eux.
+
 Wikipédia  11 octobre 2026 à 19:30 LOBOKO2 
 https://www.mediawiki.org/wiki/Help:Formatting/fr
