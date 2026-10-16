@@ -25,6 +25,7 @@ Les deux [[Histoire complète d'Hollow Knight|fins]] restantes sont accessibles 
 </ol>
 
 <ul>
+{{Multi-column numbered list|lst=lower-alpha|125|Il existe également<li>deux autres fins<li>alternatives,}}
 Il existe également deux autres fins alternatives, 
 disponibles dans le DLC gratuit "Godmaster" 
 La première consiste à battre la Radiance Véritable (Absolute Radiance), 
