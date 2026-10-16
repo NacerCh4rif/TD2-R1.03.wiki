@@ -1,3 +1,99 @@
+=Gameplay (jeu de base)=
+
 ''*Sur cette page vous retrouverez une explication détaillé de Hollow Knight.*''
 
-Hollow Knight est un jeu où vous contrôlez un petit insecte avec un crâne en guise de tête. Ce jeu opte pour le modèle appelé '''''metroidvania'''''. Ce modèle se base sur une exploration d'un monde vaste et non linéaire ou le personnage principal se déplace à la recherche de capacités bloquées ou oubliés. Plusieurs concepts surgissent alors comme le ''backtracking'' : cela consiste à se retrouver bloquer à un moment dans l'exploration du monde et devoir débloquer une nouvelle capacité afin de se débloquer. Comme le nom du modèle l'indique, ce style vient de la licence de jeu '''''metroid'''''' du studio Nintendo avec le premier jeu '''''Metroid''''' sorti en 1986.
+Hollow Knight est un jeu où vous contrôlez un petit insecte avec un crâne de squelette sur la tête. Ce jeu opte pour le modèle appelé '''''metroidvania'''''. Ce modèle se base sur une exploration d'un monde vaste et non linéaire ou le personnage principal se déplace à la recherche de capacités bloquées ou oubliés. Plusieurs concepts surgissent alors comme le ''backtracking'' : cela consiste à se retrouver bloquer à un moment dans l'exploration du monde et devoir débloquer une nouvelle capacité afin de se débloquer. Comme le nom du modèle l'indique, ce style vient de la licence de jeu '''''metroid'''''' du studio Nintendo avec le premier jeu '''''Metroid''''' sorti en 1986.
+
+==<u>Comment joue-t-on à Hollow Knight ?</u>==
+
+Hollow Knight se sert de plusieurs mécaniques différentes qui nous permet de se déplacer dans le jeu et d’interagir avec l'environnement :   
+*Une barre de vie : celle-ci est représentée par des masques que nous comptons au nombre de cinq au début du jeu affiché en haut à gauche. La plupart des dégâts faits par l'environnement et les ennemis/Boss sont à hauteur de 1 point de vie.
+*Une jauge d'âme : elle sert à la capacité de soin appelé '''''concentration''''' qui est déclenchable quand le chevalier (Knight) est sur le sol bloquant ainsi ses mouvements et régénérant ainsi 1 masque en 1,14 secondes puis 1 de plus toutes les 0,89 seconde dans la mesure où il nous reste assez d'âme dans notre jauge (1/3 de jauge d'âme par masque restauré). Elle est également affiché en haut à gauche à côté de la barre de vie.
+*Une arme : Dans ce jeu, l'arme est un aiguillon qui nous permettra de braver les dangers tels que des ennemies ou des boss. Cet aiguillon possède du recul qui faudra parfois prendre en compte pendant les combats.
+*Un saut : C'est un mouvement de base de tout jeu mais pourtant il est essentiel dans Hollow Knight car il intègre le type de jeu de plateforme 2D qui demande ainsi aux joueurs de savoir utiliser les mouvements du Chevalier afin de passer de salle en salle.
+*Une carte : Elle n'est pas accessible au lancement du jeu et n'est pas un élément obligatoirement récupérable mais est disponible très tôt dans le jeu afin de guider le Chevalier dans sa quête.
+
+De plus ce jeu ajoute des mécaniques au style assez unique :
+*Des charmes : il en existe 37 et permettent la personnalisation du gameplay pour le joueur en ajoutant des changements ou améliorations de certaines mécaniques contribuant alors au confort de jeu.
+*Des capacités: Au nombre de 16, elles se débloquent au cours de l'avancement du jeu et, comme évoqué précédemment, certaines capacités seront essentiels à l'obtention d'autres les rendant très liées.
+
+==<u>Boss</u>==
+
+Le jeu de base compte <s>36</s>(non je ne sais pas compter) 35 boss : 
+*Faux Chevalier (False Knight)
+*Hornet Protectrice (Hornet Protector) (Vertchemin)
+*Maître de l'Âme (Soul Master)
+*Défenseur Bousier (Dung Defender)
+*Vaisseau Corrompu (Broken Vessel)
+*Veilleurs (Watcher Knights)
+*Uumuu
+*Hornet Sentinelle (Hornet Sentinel) (Frontière du Royaume)
+*Hollow Knight (Boss final standard)
+*Radiance (Vrai boss final du jeu de base)
+*Mère Gruz (Gruz Mother)
+*Mouche Vengeresse Royale (Vengefly King)
+*Mawlek Maussade / le pessimiste (Brooding Mawlek)
+*Guerrier de l'Âme (Soul Warrior)
+*Dames Mantes (Mantis Lords)
+*Enfouisseur Moussu (Massive Moss Charger)
+*Gardien de Cristal (Crystal Guardian)
+*Gardien Enragé (Enraged Guardian)
+*Flukemarm
+*Le Collectionneur (The Collector)
+*Nosk
+*Seigneur Traître (Traitor Lord)
+*Chevalier de la Ruche (Hive Knight)
+*Dompteur de Dieux (God Tamer) (Colisée des Fous)
+*Zote le Redoutable (Zote the Mighty)
+*Xero
+*Gorb
+*Sans-Yeux (No Eyes)
+*Hu l'Ancien (Elder Hu)
+*Galien
+*Marmu
+*Markoth
+*Champion Raté (Failed Champion) 
+*Tyran de l'Âme (Soul Tyrant)
+*Vaisseau Corrompu / Proche Disparu (Broken Vessel) (Lost Kin) 
+*Défenseur Blanc (White Defender)
+*Zote Prince Gris (Grey Prince Zote)
+
+ ==<u>Charmes</u>==
+
+Comme dit plus haut dans cette page il en existe 37 : 
+
+• Boussole Capricieuse (Wayward Compass) : Affiche votre position en temps réel sur la carte.
+• Essaim Luminescent (Gathering Swarm) : Ramasse automatiquement les Geo qui tombent au sol.
+• Coquille Solide (Stalwart Shell) : Augmente le temps d'invincibilité après avoir reçu un coup.
+• Âme de Sang-sue (Soul Catcher) : Permet de gagner un peu plus d'Âme à chaque coup d'aiguillon.
+• Dévoreur d'Âme (Soul Eater) : Permet de gagner énormément d'Âme à chaque coup d'aiguillon.
+• Maître de la Fuite (Dashmaster) : Permet de foncer (dash) plus souvent et vers le bas.
+• Fureur des Disparus (Fury of the Fallen) : Augmente massivement vos dégâts lorsqu'il ne vous reste qu'un seul masque de vie.
+• Pierre de Dureté (Steady Body) : Supprime le recul vers l'arrière lorsque vous frappez un ennemi.
+• Taillade Rapide (Quick Slash) : Permet de frapper beaucoup plus rapidement avec l'aiguillon.
+• Longue Lame (Longnail) : Augmente légèrement la portée de l'aiguillon.
+• Marque de Fierté (Mark of Pride) : Augmente grandement la portée de l'aiguillon.
+• Gros Dard (Heavy Blow) : Repousse les ennemis plus loin lorsqu'ils reçoivent un coup.
+• Ombre Shamanique (Shaman Stone) : Augmente la taille et les dégâts de tous vos sorts magiques.
+• Tord-Âme (Spell Twister) : Réduit le coût en Âme nécessaire pour lancer un sort.
+• Chant des Larves (Grubsong) : Vous donne de l'Âme à chaque fois que vous subissez des dégâts.
+• Elégie de la Larvemouche (Gruberfly's Elegy) : Tire des faisceaux d'énergie avec l'aiguillon quand votre vie est au maximum.
+• Concentration Rapide (Quick Focus) : Permet de se soigner beaucoup plus vite.
+• Concentration Profonde (Deep Focus) : Soigne deux masques à la fois, mais le soin prend plus de temps.
+• Carapace de Balder (Balder Shell) : Crée une carapace protectrice qui bloque les dégâts pendant que vous vous soignez.
+• Sang de Ruche (Hiveblood) : Régénère automatiquement le dernier masque de vie perdu au bout de quelques secondes.
+• Bénédiction de Joni (Joni's Blessing) : Convertit tous vos masques en masques bleus temporaires et en ajoute plusieurs.
+• Cœur de Sang-de-vie (Lifeblood Heart) : Ajoute 2 masques bleus temporaires lors des repos sur les bancs.
+• Noyau de Sang-de-vie (Lifeblood Core) : Ajoute 4 masques bleus temporaires lors des repos sur les bancs.
+• Porteur de Rêves (Dream Wielder) : Permet de charger l'Aiguillon des Rêves plus vite et d'obtenir deux fois plus d'Âme.
+• Épines d'Agonie (Thorns of Agony) : Fait jaillir des ronces épineuses tout autour de vous quand vous prenez un coup.
+• Champignon à Spores (Spore Shroom) : Libère un nuage de poison infligeant des dégâts pendant que vous vous soignez.
+• Blason du Défenseur (Dung Defender's Crest)  Émet une odeur nauséabonde (nuage toxique permanent) autour de vous.
+• Ombre Tranchante (Sharp Shadow) : Transforme votre dash d'ombre en attaque offensive qui blesse les ennemis.
+• Corps de Fluke (Flukenest) : Remplace le sort d'Esprit Vengeur par une horde de petites sangsues explosives.
+• Chant de la Larve (Glowing Womb) : Consomme votre Âme pour faire apparaître de petites mouches explosives alliées.
+• Cœur Fragile (Fragile Heart) : Ajoute 2 masques de vie supplémentaires. Se brise si vous mourez.
+• Cupidité Fragile (Fragile Greed) : Les ennemis lâchent plus de Geo à leur mort. Se brise si vous mourez.
+• Force Fragile (Fragile Strength) : Augmente les dégâts physiques de l'aiguillon de 50%. Se brise si vous mourez.
+• Âme du Roi (Kingsoul) : Génère continuellement et passivement de l'Âme.
+• Cœur de Vide (Void Heart) : Remplace définitivement l'Âme du Roi. Ne coûte aucun cran et permet de débloquer les vraies fins du jeu.
