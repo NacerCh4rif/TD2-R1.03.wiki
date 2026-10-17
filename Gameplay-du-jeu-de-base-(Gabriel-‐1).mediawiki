@@ -61,7 +61,7 @@ Le jeu de base compte <s>36</s>(non je ne sais pas compter) 35 boss :
 
 ==<u>Charmes</u>==
 
-Comme dit plus haut dans cette page il en existe <a href="https://fr.hollowknight.wiki/w/Charmes">37</a> : 
+Comme dit plus haut dans cette page il en existe <a href="https://fr.hollowknight.wiki/w/Charmes">36</a> : 
 
 *Boussole Capricieuse (Wayward Compass) : Affiche votre position en temps réel sur la carte.
 *Essaim Luminescent (Gathering Swarm) : Ramasse automatiquement les Geo qui tombent au sol.
@@ -82,7 +82,6 @@ Comme dit plus haut dans cette page il en existe <a href="https://fr.hollowknigh
 *Concentration Rapide (Quick Focus) : Permet de se soigner beaucoup plus vite.
 *Concentration Profonde (Deep Focus) : Soigne deux masques à la fois, mais le soin prend plus de temps.
 *Carapace de Balder (Balder Shell) : Crée une carapace protectrice qui bloque les dégâts pendant que vous vous soignez.
-*Sang de Ruche (Hiveblood) : Régénère automatiquement le dernier masque de vie perdu au bout de quelques secondes.
 *Bénédiction de Joni (Joni's Blessing) : Convertit tous vos masques en masques bleus temporaires et en ajoute plusieurs.
 *Cœur de Sang-de-vie (Lifeblood Heart) : Ajoute 2 masques bleus temporaires lors des repos sur les bancs.
 *Noyau de Sang-de-vie (Lifeblood Core) : Ajoute 4 masques bleus temporaires lors des repos sur les bancs.
