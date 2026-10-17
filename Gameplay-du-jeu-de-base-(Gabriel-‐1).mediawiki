@@ -3,13 +3,13 @@
 ''*Sur cette page vous retrouverez une explication détaillé de Hollow Knight.*''
 
 Hollow Knight est un jeu où vous contrôlez un petit insecte avec un crâne de squelette sur la tête. Ce jeu opte pour le modèle appelé '''''metroidvania'''''. Ce modèle se base sur une exploration d'un monde vaste et non linéaire ou le personnage principal se déplace à la recherche de capacités bloquées ou oubliés. Plusieurs concepts surgissent alors comme le ''backtracking'' : cela consiste à se retrouver bloquer à un moment dans l'exploration du monde et devoir débloquer une nouvelle capacité afin de se débloquer. Comme le nom du modèle l'indique, ce style vient de la licence de jeu '''''metroid'''''' du studio Nintendo avec le premier jeu '''''Metroid''''' sorti en 1986. 
-<a href ="https://leclaireur.fnac.com/article/cp72527-metroidvania-definition-origines-meilleurs-jeux-tout-savoir-sur-le-genre/">(source)</a>
+(<a href="https://leclaireur.fnac.com/article/cp72527-metroidvania-definition-origines-meilleurs-jeux-tout-savoir-sur-le-genre/">source</a>)
 
 ==<u>Comment joue-t-on à Hollow Knight ?</u>==
 
 Hollow Knight se sert de plusieurs mécaniques différentes qui nous permet de se déplacer dans le jeu et d’interagir avec l'environnement :   
 *Une barre de vie : celle-ci est représentée par des masques que nous comptons au nombre de cinq au début du jeu affiché en haut à gauche. La plupart des dégâts faits par l'environnement et les ennemis/Boss sont à hauteur de 1 point de vie.
-*Une jauge d'âme : elle sert à la capacité de soin appelé '''''concentration''''' qui est déclenchable quand le chevalier (Knight) est sur le sol bloquant ainsi ses mouvements et régénérant ainsi 1 masque en 1,14 secondes puis 1 de plus toutes les 0,89 seconde dans la mesure où il nous reste assez d'âme dans notre jauge (1/3 de jauge d'âme par masque restauré). Elle est également affiché en haut à gauche à côté de la barre de vie.
+*Une jauge d'âme : elle sert à la capacité de soin appelé '''''<a href="https://hollowknight.fandom.com/wiki/Focus">canalisation</a>''''' qui est déclenchable quand le chevalier (Knight) est sur le sol bloquant ainsi ses mouvements et régénérant ainsi 1 masque en 1,14 secondes puis 1 de plus toutes les 0,89 seconde dans la mesure où il nous reste assez d'âme dans notre jauge (1/3 de jauge d'âme par masque restauré). Elle est également affiché en haut à gauche à côté de la barre de vie.
 *Une arme : Dans ce jeu, l'arme est un aiguillon qui nous permettra de braver les dangers tels que des ennemies ou des boss. Cet aiguillon possède du recul qui faudra parfois prendre en compte pendant les combats.
 *Un saut : C'est un mouvement de base de tout jeu mais pourtant il est essentiel dans Hollow Knight car il intègre le type de jeu de plateforme 2D qui demande ainsi aux joueurs de savoir utiliser les mouvements du Chevalier afin de passer de salle en salle.
 *Une carte : Elle n'est pas accessible au lancement du jeu et n'est pas un élément obligatoirement récupérable mais est disponible très tôt dans le jeu afin de guider le Chevalier dans sa quête.
@@ -61,7 +61,7 @@ Le jeu de base compte <s>36</s>(non je ne sais pas compter) 35 boss :
 
 ==<u>Charmes</u>==
 
-Comme dit plus haut dans cette page il en existe 37 : 
+Comme dit plus haut dans cette page il en existe <a href="https://fr.hollowknight.wiki/w/Charmes">37</a> : 
 
 *Boussole Capricieuse (Wayward Compass) : Affiche votre position en temps réel sur la carte.
 *Essaim Luminescent (Gathering Swarm) : Ramasse automatiquement les Geo qui tombent au sol.
@@ -101,7 +101,7 @@ Comme dit plus haut dans cette page il en existe 37 :
 
 ==<u>Capacités</u>==
 
-Voici la liste de toutes les capacités du jeu : 
+Voici la liste de <a href"https://fr.hollowknight.wiki/w/Sorts_et_Capacit%C3%A9s_(Hollow_Knight)>toutes les capacités</a> du jeu : 
 
 *Esprit Coquille (Focus) : Consomme de l'Âme pour restaurer vos masques de vie. (Obtenu dès le début).
 *Cape de Papillon de Nuit (Mothwing Cloak) : Permet d'effectuer une ruée (dash) horizontale au sol ou dans les airs.
@@ -120,8 +120,3 @@ Voici la liste de toutes les capacités du jeu :
 *Entaille Cyclone (Cyclone Slash) : Enseigné par Oro. Une attaque tourbillonnante qui frappe plusieurs fois les ennemis autour de vous.
 *Entaille Flash (Dash Slash) : Enseigné par Mato. Une attaque puissante vers l'avant déclenchée immédiatement après une ruée.
 *Grande Entaille (Great Slash) : Enseigné par Sheo. Une attaque chargée dévastatrice avec une immense portée devant vous.
-
-sources : 
-https://hollowknight.fandom.com/wiki/Focus
-https://fr.hollowknight.wiki/w/Charmes
-https://fr.hollowknight.wiki/w/Boss_(Hollow_Knight)
