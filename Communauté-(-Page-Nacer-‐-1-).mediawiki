@@ -1,5 +1,7 @@
 <h1><em>La communauté d'Hollow Knight</em></h1>
 
+<h2> Popularité </h2>
+
 Hollow knight s'est vendu à plus de<b> 15 millions d'exemplaires </b>, <b>7 millions</b> pour Silksong, et compte une fanbase de <b> plusieurs centaines de milliers de personnes. </b>
 
 De nombreuses pages communautaires lui sont dédiées, comme une page reddit, <a href="https://www.reddit.com/r/HollowKnight/?tl=fr">r/HollowKnight</a>, une page <a href="https://hollowknight.fandom.com/fr/wiki/Accueil"> wiki communautaire</a> ( qui est notamment traduite en français ! ), une page communautaire sur <a href="https://steamcommunity.com/app/367520"> Steam</a>...
@@ -16,9 +18,14 @@ Exemples :
 </a>
 </li>
 </ul>
-<h3> Mais l'un des évènements les plus marquant de l'histoire des jeux et de la communauté est sûrement l'annonce d'<em>Hollow Knight : Silksong</em></h3>  
 
-Dévoilé le 4 septembre 2019 dans un <a href="https://youtu.be/yQxwbZsL14Y?si=ApBX7p0XoUNfFtyY">Nintendo Direct</a>  
+<h2> Évènements marquants </h2>
+
+De nombreux évènements ont boulversés l'histoire des jeux et de la communauté, comme la sortie d'Hollow Knight : Silksong, où <a href="https://www.reddit.com/r/pcmasterrace/comments/1n8b0am/hollow_knight_silksong_just_crashed_steam/">les serveurs de Steam n'ont pas pu faire face à l'engouement d'un jeu indé disponible pour une ventaine d'euros.</a>
+
+<h3> Mais l'un des évènements les plus marquants de l'histoire des jeux et de la communauté est sûrement l'annonce d'<em>Hollow Knight : Silksong</em></h3>  
+
+Dévoilé le 4 septembre 2019 dans un <a href="https://youtu.be/yQxwbZsL14Y?si=ApBX7p0XoUNfFtyY">Nintendo Direct</a>, le jeu a rapidement déçu par le manque de clareté et de nouvelles quant au développement du jeu, si bien qu'une chaine YouTube au nom de <a href="UC9OmOMZS6rU0_jIdZOxSHxw">Daily Silksong News</a> vu le jour   
 
 Mais comment parler de la communauté d'Hollow Knight sans parler des <b><em>speedruns</em></b> ?
 
