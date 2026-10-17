@@ -1,5 +1,4 @@
-
-
+Hollow Knight compte 4 contenu téléchargeable gratuit ayant pour but de compléter certains aspects du jeu.
 ==<u>Contenu Téléchargeable</u>==
 
 L'extension Hidden Dreams (Rêves cachés) est sortie le 3 août 2017. Cette toute première mise à jour se concentre sur l'ajout de deux combats de boss optionnels particulièrement corsés, destinés aux joueurs ayant déjà bien avancé dans l'aventure : le Prince Gris Zote et le Défenseur Blanc (une version de rêve du Défenseur Bousier). Elle introduit également la Station cachée dans les Voies d'Eau Royales, un nouveau système de voyage rapide avec le Portail des Rêves, ainsi qu'un nouveau charme (Porteur de Rêves).
@@ -12,7 +11,7 @@ L'extension Godmaster (Maître des Dieux), initialement nommée Gods & Glory, es
 
 ==<u>Boss</u>==
 
-Les DLC arrivent en ajoutant <mark>12 boss</mark>: 
+Les DLC arrivent en ajoutant <u>12 boss</u>: 
 
 *Prince Gris Zote (Hidden Dreams)
 *Défenseur Blanc (Hidden Dreams)
