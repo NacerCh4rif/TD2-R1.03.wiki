@@ -56,8 +56,6 @@ Le jeu de base compte <s>36</s>(non je ne sais pas compter) 35 boss :
 *Champion Raté (Failed Champion) 
 *Tyran de l'Âme (Soul Tyrant)
 *Vaisseau Corrompu / Proche Disparu (Broken Vessel) (Lost Kin) 
-*Défenseur Blanc (White Defender)
-*Zote Prince Gris (Grey Prince Zote)
 
 ==<u>Charmes</u>==
 
