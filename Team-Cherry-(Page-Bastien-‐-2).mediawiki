@@ -2,6 +2,20 @@
 Le studio '''Team Cherry''' à été fondé par les deux collaborateurs Ari Gibson et William Pellen au cours de l'année 2014. Il n'ont pour le moment pas énormément de jeux à leur actif, à vrai dire, seulement deux, les très célèbres <u>''Hollow Knight''</u> et <u>''Hollow Knight : Silksong''</u> qui était au départ prévue pour être un simple DLC pour le jeu de base. Au final, après une hype grandissante et une attente semblant interminable, <u>''Silksong''</u> et finalement annoncer pour 2025, qui par ailleurs fut beaucoup parler de lui à sa sortie, certain le trouvait très réussi, d'autres relevaient le fait que la qualité ne correspondait à la durée attendue pour la sortie de ce second opus.
 
 == Récapitulatif ==
+{|class="wikitable"
+style="marigin.auto"
+! Année !! Titre !! Genre !! Plateforme !! Notes supplémentaires
+|-
+| 2017 || Hollow Knight || Metroidvania || Windows, Linux, macOS, Nintendo Switch, Playstation 4, Xbox One || Sorti sous le nom de Hollow Knight: Voidheart Edition sur PS4 et Xbox One ||
+|-
+| 2025 || Hollow Knight: Silksong || Metroidvania || Windows, Linux, macOS, Nintendo Switch, Nintendo Switch 2, Playstation 4, Playstation 5, Xbox One, Xbox Series X/S || Initialement prévu comme DLC pour Hollow Knight. ||
+|}
+
+== Sources ==
+<ol>
+<li> Site officiel du studio Team Cherry ([https://www.teamcherry.com.au/about])
+<li> Wikipédia - Team Cherry - Agonatrix - 9 Juillet 2026 à 20:55 ([https://fr.wikipedia.org/wiki/Team_Cherry])
+</ol>
 
 
  
