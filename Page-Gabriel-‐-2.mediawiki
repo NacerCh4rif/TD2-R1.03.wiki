@@ -1,0 +1,42 @@
+
+
+==<u>Contenu Téléchargeable</u>==
+
+L'extension Hidden Dreams (Rêves cachés) est sortie le 3 août 2017. Cette toute première mise à jour se concentre sur l'ajout de deux combats de boss optionnels particulièrement corsés, destinés aux joueurs ayant déjà bien avancé dans l'aventure : le Prince Gris Zote et le Défenseur Blanc (une version de rêve du Défenseur Bousier). Elle introduit également la Station cachée dans les Voies d'Eau Royales, un nouveau système de voyage rapide avec le Portail des Rêves, ainsi qu'un nouveau charme (Porteur de Rêves).
+
+L'extension The Grimm Troupe (La Troupe Grimm) a été déployée le 26 octobre 2017. C'est l'une des mises à jour les plus appréciées, car elle apporte une quête narrative majeure. En allumant une lanterne cachée dans les Falaises Hurlantes, le joueur fait venir un cirque cauchemardesque à Dirtmouth. Ce DLC introduit des personnages emblématiques comme Grimm et Divine (qui permet d'améliorer les charmes fragiles), ajoute 5 nouveaux charmes, de nouveaux ennemis, et se conclut par l'un des combats de boss les plus spectaculaires et difficiles du jeu contre le Roi du Cauchemar.
+
+L'extension Lifeblood (Sang-de-vie) est parue le 20 avril 2018. Plus technique que les autres, cette mise à jour s'est d'abord concentrée sur l'optimisation globale du jeu, le perfectionnement des animations et le rééquilibrage de nombreux boss. Elle a tout de même apporté du contenu concret, notamment un tout nouveau combat de boss ainsi qu'un charme, l'ajout de marqueurs personnalisés pour la carte du monde, et une refonte des mécaniques liées aux masques bleus de Sang-de-vie.
+
+L'extension Godmaster (Maître des Dieux), initialement nommée Gods & Glory, est sortie le 23 août 2018. Il s'agit du DLC ultime et le plus exigeant en termes de difficulté. En trouvant un PNJ caché dans les Voies d'Eau Royales, le joueur accède à la Maison des Dieux. Cette zone propose un mode "Boss Rush" sous forme de plusieurs Panthéons successifs, où il faut enchaîner tous les boss du jeu. Ce DLC introduit également de nouvelles variantes de boss uniques et débloque les fins alternatives les plus secrètes et spectaculaires de l'histoire.
+
+==<u>Boss</u>==
+
+Les DLC arrivent en ajoutant <mark>12 boss</mark>: 
+
+*Prince Gris Zote (Hidden Dreams)
+*Défenseur Blanc (Hidden Dreams)
+*Maître de la Troupe Grimm (The Grimm Troupe)
+*Roi de la Cauchemar (The Grimm Troupe)
+*Chevalier de la Ruche (Lifeblood)
+*Frères Oro et Mato (Godmaster)
+*Maître Peintre Sheo (Godmaster)
+*Grand Maître de l'Aiguillon Sly (Godmaster)
+*Nosk Ailé (Godmaster)
+*Sœurs d'Armes (Godmaster)
+*Pur Vaisseau (Godmaster)
+*Radiance Absolue (Godmaster)
+
+==<u>Charmes</u>==
+
+Au total, le nombre de charme s'élève a <a href="https://fr.hollowknight.wiki/w/Charmes">45</a> donc 9 sont ajoutés par les DLC : 
+
+*Sang de Ruche (Hiveblood) : Régénère automatiquement le dernier masque de vie perdu au bout de quelques secondes.
+*L'héritier de Grimm (Grimmchild) : Invoque un compagnon qui attaque vos ennemis.
+*Mélodie insouciante (Carefree Melody) : Donne une chance de bloquer les dégâts (s'obtient en choisissant la voie du bannissement, remplaçant l'Héritier de Grimm).
+*Bouclier éthéré (Dreamshield) : Crée un bouclier rotatif autour du Chevalier pour bloquer les projectiles et blesser les ennemis.
+*Chant du tisserand (Weaversong) : Invoque de petites araignées pour attaquer les cibles au sol.
+*Maître de la vitesse (Sprintmaster) : Augmente la vitesse de course au sol du Chevalier (vendu par l'apothicaire Sly à Dirtmouth).
+*Cœur indestructible : Ajoute 2 masques de vie supplémentaires. (Amélioration de Cœur fragile)
+*Avidité indestructible : Les ennemis font tomber plus de Géos à leur mort. (Amélioration de Avidité fragile)
+*Force indestructible : Augmente les dégâts physiques de l'aiguillon de 50 %. (Amélioration de Force fragile)
