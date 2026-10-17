@@ -2,7 +2,8 @@
 
 ''*Sur cette page vous retrouverez une explication détaillé de Hollow Knight.*''
 
-Hollow Knight est un jeu où vous contrôlez un petit insecte avec un crâne de squelette sur la tête. Ce jeu opte pour le modèle appelé '''''metroidvania'''''. Ce modèle se base sur une exploration d'un monde vaste et non linéaire ou le personnage principal se déplace à la recherche de capacités bloquées ou oubliés. Plusieurs concepts surgissent alors comme le ''backtracking'' : cela consiste à se retrouver bloquer à un moment dans l'exploration du monde et devoir débloquer une nouvelle capacité afin de se débloquer. Comme le nom du modèle l'indique, ce style vient de la licence de jeu '''''metroid'''''' du studio Nintendo avec le premier jeu '''''Metroid''''' sorti en 1986.
+Hollow Knight est un jeu où vous contrôlez un petit insecte avec un crâne de squelette sur la tête. Ce jeu opte pour le modèle appelé '''''metroidvania'''''. Ce modèle se base sur une exploration d'un monde vaste et non linéaire ou le personnage principal se déplace à la recherche de capacités bloquées ou oubliés. Plusieurs concepts surgissent alors comme le ''backtracking'' : cela consiste à se retrouver bloquer à un moment dans l'exploration du monde et devoir débloquer une nouvelle capacité afin de se débloquer. Comme le nom du modèle l'indique, ce style vient de la licence de jeu '''''metroid'''''' du studio Nintendo avec le premier jeu '''''Metroid''''' sorti en 1986. 
+<a href ="https://leclaireur.fnac.com/article/cp72527-metroidvania-definition-origines-meilleurs-jeux-tout-savoir-sur-le-genre/">(source)</a>
 
 ==<u>Comment joue-t-on à Hollow Knight ?</u>==
 
@@ -120,7 +121,7 @@ Voici la liste de toutes les capacités du jeu :
 *Entaille Flash (Dash Slash) : Enseigné par Mato. Une attaque puissante vers l'avant déclenchée immédiatement après une ruée.
 *Grande Entaille (Great Slash) : Enseigné par Sheo. Une attaque chargée dévastatrice avec une immense portée devant vous.
 
-sources : https://leclaireur.fnac.com/article/cp72527-metroidvania-definition-origines-meilleurs-jeux-tout-savoir-sur-le-genre/
+sources : 
 https://hollowknight.fandom.com/wiki/Focus
 https://fr.hollowknight.wiki/w/Charmes
 https://fr.hollowknight.wiki/w/Boss_(Hollow_Knight)
