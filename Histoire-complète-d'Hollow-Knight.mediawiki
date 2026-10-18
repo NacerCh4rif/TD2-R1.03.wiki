@@ -23,8 +23,8 @@ les plus puissants de l'époque : <u>Monomon l'Érudite, Lurien le Veilleur, et 
 En recherche d'aventure, le Chevalier incarné par le joueur fait halte au village de Dirtmouth, dont il fait la base de ses futures pérégrinations. Sous terre, il découvre de glorieux vestiges, des habitants charismatiques et des créatures dangereuses qui ont fait des souterrains leur habitat. Il croise notamment une insecte nommée Hornet, qui a la protection des vestiges du royaume à cœur.
 Elle lui fait comprendre la nécessité de mettre fin à l'infection qui ronge de nouveau les esprits des habitants d'Hallownest.</code>
 
-Une interprétation veut en effet que le Hollow Knight
-ne fût pas aussi vide que l'avait espéré le Roi Pâle,
+Une interprétation veut en effet que le '''Hollow Knight'''
+ne fût pas aussi vide que l'avait espéré le '''Roi Pâle''',
 et que sa maigre conscience l'empêche de contenir l'énergie du Fléau,
 qui filtre à travers le temple et contamine Hallownest.
 
@@ -33,7 +33,7 @@ qui filtre à travers le temple et contamine Hallownest.
 Lorsque le joueur brise le premier sceau,
 le Temple de l'Œuf Noir est d'ailleurs fragilisé, 
 et la zone des Routes oubliées est aussitôt contaminée par le Fléau,
-lui-même symbolisé par une émanation orange.
+lui-même symbolisé par une émanation <span style="color:#FF4500;">orange</span>.
 Les monstres de la zone sont infectés et beaucoup plus puissants.
 
 '''La première fin que débloque naturellement le joueur est funeste. Une fois entré dans le temple, le Chevalier parvient à occire le Hollow Knight, non sans l'aide du concerné : celui-ci se mutile volontairement, comme s'il voulait mourir et laisser le petit Chevalier prendre sa place et mettre fin à ses tourments. Lors du combat, la musique répète le même motif de manière obsessionnelle, un marqueur de la souffrance du Hollow Knight, qui cherche à échapper à sa condition et s'inflige lui-même des dégâts. Le Chevalier finit par absorber le fléau qui le parasite, et se fait enchaîner à la place de son adversaire, devenant Hollow Knight à son tour, un chevalier creux enfermé et condamné à voir l'histoire se répéter.''' '''''Le futur est sombre : plus aucun Rêveur n'aide à sceller le temple, et rien ne laisse indiquer que le Chevalier sera capable de tenir l'énergie du fléau comme le faisait l'ancien Hollow Knight, d'autant que le Roi pâle lui-même considérait le Chevalier incarné par le joueur comme un échec lors de la création du premier Hollow Knight. Peut-être, une fois fini de consumer le Chevalier, le Fléau pourra-t-il simplement gagner Hallownest et poursuivre son œuvre. Il s'agit de la fin accessible par défaut après avoir triomphé des trois Rêveurs.'''''
