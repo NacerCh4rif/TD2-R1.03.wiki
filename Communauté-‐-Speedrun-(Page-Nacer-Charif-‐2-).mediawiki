@@ -1,8 +1,10 @@
 <h1><em>Les Speedrun Hollow Knight</em></h1>
 
-<h3>Quand on speedrun un jeu, cela veut dire le finir le plus rapidement possible.</h3>
+<h3>Quand on <i>speedrun</i> un jeu, cela veut dire le finir le plus rapidement possible.</h3>
 
-Les speedruns sont une part importante de la communauté, et de nombreux.ses joueur.euses se disputent la première place sur <a href="https://www.speedrun.com/hollowknight">Speedrun.com</a> 
+<a href="https://www.reddit.com/r/gamedev/comments/1smg2ye/speedrunning_and_its_community_are_they_worth/">Les speedruns sont une part importante de la communauté des jeux indés</a>, et Hollow Knight ne fait pas exception : 
+
+De nombreux.ses joueur.euses se disputent la première place sur <a href="https://www.speedrun.com/hollowknight">Speedrun.com</a>. 
 
 Un.e joueur.euse (<a href="https://www.speedrun.com/users/zVypurr">zVypurr</a>) a réussi à finir le jeu en 30 minutes et 49 secondes ! <sub>Ce qui équivaut plus ou moins au temps que prend la connexion d'AMU pour charger un simple caractère sur cette page lors des heures de cours.</sub>
 
@@ -15,4 +17,13 @@ De nombreuses catégories existent sur <a href="https://www.speedrun.com">Speedr
 <li> le 100% (compléter le jeu dans son entièreté, ce qui peut impliquer l'obtention de tous les collectibles, de tous les succès...pour les joueurs.euses avares qui veulent un quota heures de jeu/prix du jeu tendant vers 0)</li>
 
 <li>le Low% (le contraire du 100%, compléter le jeu en ayant accompli le moins d'objectifs possible, pour les joueurs.euses voulant découvrir le moins d'aspects possible du jeu qu'iels ont payé pleins pôts. <sub>Peut-être qu'en s'intéressant au jeu en profondeur pour trouver les différentes routes les plus optimisées, leur plan tombe directement à l'eau ?</sub> </li>
-</ul>  
+</ul>
+
+<h3> <a href="https://youtu.be/h32IOc_hoeQ?si=KLVanKw2GOFDKC81">Les principales techniques utilisées</a></h3>
+
+Parmi les techniques principales utilisées, on retrouve notamment ( liste non-exhaustive ) :
+<ul>
+<li> Le <i>Menu Dropping</i> : augmente la vitesse de chute et annule l'animation qui est censée se jouer lorsque le joueur tombe d'une certaine hauteur</li>
+<li> Le <i>Edge Cancel</i> : permet d'annuler l'animation de chute en tombant sur le bord d'une plateforme, puis en tombant directement de cette même plateforme </li> 
+<li> Skips : Plusieurs passages du jeu peuvent prendre un certain temps à finir, c'est là que les joueurs ont découvert des moyens de les contourner. Par exemple, il est possible de <i>one-shot</i> le gardien de Greenpath, de skip plusieurs section de GreenPath, comme lors de la première apparition de Hornet, etc...
+</ul> 
