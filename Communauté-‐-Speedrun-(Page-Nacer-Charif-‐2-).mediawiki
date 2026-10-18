@@ -1,4 +1,4 @@
-<h1><em>Les Speedrun Hollow Knight</em></h1>
+<h1><em>Les Speedruns Hollow Knight</em></h1>
 
 <h3>Quand on <i>speedrun</i> un jeu, cela veut dire le finir le plus rapidement possible.</h3>
 
